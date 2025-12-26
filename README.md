@@ -31,9 +31,6 @@ cargo new rust-streamer
 
 ## Run streamer CLI
 ```
-cargo run -- \
-  --file ../videos/sample.mp4 \
-  --start 0 \
-  --end 1000000
+./target/release/rust-streamer --file ../videos/sample.mp4 --start 0 --end 131072 > out.mp4
 ```
 
